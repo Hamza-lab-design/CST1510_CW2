@@ -8,3 +8,9 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+
+# files the walkthroughs create when you run them
+walkthroughs/**/*.db
+walkthroughs/**/users.txt
+walkthroughs/**/demo.txt
+walkthroughs/**/challenge_users.txt
